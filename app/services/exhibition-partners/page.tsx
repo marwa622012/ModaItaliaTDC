@@ -29,7 +29,7 @@ const exhibitions: Exhibition[] = [
     location: "Jeddah, Saudi Arabia",
     description:
       "The premier fashion and textile event in Saudi Arabia, connecting the Middle Eastern market with global suppliers and manufacturers.",
-    flyerImage: "/images/saudi-trade-fair/e9f6ee6b-20ca-48eb-8ff4-ce67db1e40b7.jfif",
+    flyerImage: "/images/saudi-trade-fair/e9f6ee6b-20ca-48eb-8ff4-ce67db1e40b7.jpeg",
     flyerPdf: "/assets/FLYER_ SFTE (1).pdf",
   },
   {
