@@ -128,7 +128,7 @@ export default function Footer() {
           <p className="font-medium mb-4">Contact Us</p>
           <ul className="space-y-3 text-sm text-white/60">
             <li className="flex items-center gap-2">
-              <span aria-hidden>📞</span> +20 1286693375
+              <span aria-hidden>📞</span> +20 128 669 3375
             </li>
             <li className="flex items-center gap-2">
               <span aria-hidden>✉️</span>heba.modaitalia@yahoo.com

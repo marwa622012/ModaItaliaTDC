@@ -24,7 +24,7 @@ export const shirtsCatalogs: Catalog[] = [
   },
   {
     slug: "dobby-shirt",
-        catalogName: "DOBBY SHIRT",
+        catalogName: "Dobby Shirt",
 
     coverImage:
       "/images/shirts/shirt 2/copert_dobby_shirt_26_27_2048x2048.webp",
@@ -40,7 +40,7 @@ export const shirtsCatalogs: Catalog[] = [
   },
   {
     slug: "over-shirt",
-        catalogName: "OVER SHIRT",
+        catalogName: "Over Shirt",
 
     coverImage:
       "/images/shirts/shirt 3/copert_overcheck_f214431f-fe63-4186-8461-a3691b811b8c_2048x2048.webp",
@@ -54,7 +54,7 @@ export const shirtsCatalogs: Catalog[] = [
   },
   {
     slug: "dress-shirts",
-        catalogName: "DRESS SHIRT",
+        catalogName: "Dress Shirts",
 
     coverImage: "/images/shirts/shirt 4/1.webp",
     images: [
@@ -68,7 +68,7 @@ export const shirtsCatalogs: Catalog[] = [
   },
   {
     slug: "shirt",
-        catalogName: "SHIRT",
+        catalogName: "Shirt",
 
     coverImage: "/images/shirts/shirt 1/copertshirt26_27_720x.webp",
     images: [
@@ -83,7 +83,7 @@ export const shirtsCatalogs: Catalog[] = [
   },
   {
     slug: "shirting-collection",
-        catalogName: "SHIRTING COLLECTION",
+        catalogName: " Shirting Collection",
 
     coverImage:
       "/images/shirts/shirt 5/12d9de_a3dd3a95883949b4ab649e7eb92714cc~mv2.webp",

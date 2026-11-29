@@ -28,10 +28,8 @@ export const metadata: Metadata = {
   icons: {
     icon: "/images/moda-italia-logos/logo.jpeg",
   },
+  // مفيش title ولا description هنا: كل صفحة تاخد بتاعتها من metadata الخاص بيها
   openGraph: {
-    title: "Moda Italia TDC | Fashion & Textile Agency in Egypt",
-    description:
-      "Inspiring fashion, connecting manufacturers worldwide. Discover Moda Italia's latest collections and services.",
     siteName: "Moda Italia TDC",
     locale: "en_US",
     type: "website",

@@ -99,8 +99,7 @@ const sections = [
     title: "Changes to this policy",
     body: (
       <p>
-        We may update this policy from time to time. The date below shows when it was last
-        revised.
+        We may update this policy from time to time. The date at the top shows when it was last revised.
       </p>
     ),
   },

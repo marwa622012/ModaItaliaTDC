@@ -8,15 +8,13 @@ interface CatalogGalleryProps {
   categoryLabel: string;
   categorySlug: string;
   catalogName: string;
-  // season: string;
   images?: string[];
 }
 
 export default function CatalogGallery({
   categoryLabel,
   categorySlug,
-  catalogName ,
-  // season,
+  catalogName,
   images = [],
 }: CatalogGalleryProps) {
   const [brokenImages, setBrokenImages] = useState<Set<number>>(new Set());
@@ -97,17 +95,18 @@ export default function CatalogGallery({
           <span className="inline-block text-xs tracking-[0.2em] uppercase text-[#E6531F] font-medium mb-2">
             {categoryLabel}
           </span>
-          <h2 className="text-3xl sm:text-4xl font-semibold text-[#111111] mb-2">
+          <h1 className="text-3xl sm:text-4xl font-semibold text-[#111111] mb-2">
             {catalogName}
-          </h2>
-          {/* <p className="text-sm text-[#111111]/60">{season}</p> */}
+          </h1>
         </div>
 
-        {/* شبكة الصور */}
+        {/* Image grid */}
         {validCount === 0 ? (
           <div className="flex flex-col items-center justify-center py-20 text-[#111111]/50">
-            <ImageOff className="w-10 h-10 mb-3" />
-            <p className="text-sm">لا توجد صور متاحة لهذا الكتالوج حالياً</p>
+            <ImageOff className="w-10 h-10 mb-3" aria-hidden="true" />
+            <p className="text-sm">
+              No images are available for this catalogue right now.
+            </p>
           </div>
         ) : (
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
@@ -120,18 +119,21 @@ export default function CatalogGallery({
                   type="button"
                   onClick={() => openLightbox(index)}
                   className="group relative aspect-square overflow-hidden rounded-lg bg-white border border-[#111111]/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E6531F]"
-                  aria-label={`تكبير صورة ${index + 1} من كتالوج ${catalogName}`}
+                  aria-label={`Enlarge image ${index + 1} of ${catalogName}`}
                 >
                   <Image
                     src={src}
                     alt={`${catalogName} - ${categoryLabel} ${index + 1}`}
                     fill
                     sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                    className="object-top transition-transform duration-300 group-hover:scale-105"
+                    className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
                     onError={() => handleImageError(index)}
                   />
                   <div className="absolute inset-0 bg-[#111111]/0 group-hover:bg-[#111111]/30 transition-colors duration-300 flex items-center justify-center">
-                    <ZoomIn className="w-6 h-6 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                    <ZoomIn
+                      className="w-6 h-6 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                      aria-hidden="true"
+                    />
                   </div>
                 </button>
               );
@@ -140,31 +142,32 @@ export default function CatalogGallery({
         )}
       </div>
 
-      {/* الـ Lightbox */}
+      {/* Lightbox */}
       {isOpen && activeIndex !== null && (
         <div
           className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4 sm:p-8"
           onClick={closeLightbox}
           role="dialog"
           aria-modal="true"
-          aria-label={`عرض صورة ${categorySlug}`}
+          aria-label={`${catalogName} ${categorySlug} image viewer`}
         >
-          {/* زرار الإغلاق */}
+          {/* Close */}
           <button
             type="button"
             onClick={closeLightbox}
+            autoFocus
             className="absolute top-4 right-4 sm:top-6 sm:right-6 text-white/80 hover:text-white transition-colors z-10"
-            aria-label="إغلاق"
+            aria-label="Close"
           >
-            <X className="w-7 h-7" />
+            <X className="w-7 h-7" aria-hidden="true" />
           </button>
 
-          {/* عداد الصور */}
+          {/* Counter */}
           <span className="absolute top-5 left-5 sm:top-6 sm:left-6 text-white/60 text-sm">
             {activeIndex + 1} / {images.length}
           </span>
 
-          {/* السهم السابق */}
+          {/* Previous */}
           <button
             type="button"
             onClick={(e) => {
@@ -172,12 +175,12 @@ export default function CatalogGallery({
               showPrev();
             }}
             className="absolute left-2 sm:left-6 text-white/70 hover:text-white transition-colors p-2"
-            aria-label="الصورة السابقة"
+            aria-label="Previous image"
           >
-            <ChevronLeft className="w-8 h-8" />
+            <ChevronLeft className="w-8 h-8" aria-hidden="true" />
           </button>
 
-          {/* الصورة الرئيسية */}
+          {/* Main image */}
           <div
             className="relative w-full h-full max-w-4xl max-h-[80vh]"
             onClick={(e) => e.stopPropagation()}
@@ -192,7 +195,7 @@ export default function CatalogGallery({
             />
           </div>
 
-          {/* السهم التالي */}
+          {/* Next */}
           <button
             type="button"
             onClick={(e) => {
@@ -200,9 +203,9 @@ export default function CatalogGallery({
               showNext();
             }}
             className="absolute right-2 sm:right-6 text-white/70 hover:text-white transition-colors p-2"
-            aria-label="الصورة التالية"
+            aria-label="Next image"
           >
-            <ChevronRight className="w-8 h-8" />
+            <ChevronRight className="w-8 h-8" aria-hidden="true" />
           </button>
         </div>
       )}

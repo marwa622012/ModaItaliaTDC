@@ -25,8 +25,8 @@ export const  sportswearCatalogs: Catalog[] = [
     
   },
   {
-    slug: "sports-and-street-2",
-    catalogName: "Sports & Street 2",
+    slug: "sports-and-active-wear",
+    catalogName: "Sports & active wear",
     coverImage: "/images/sport wear/5/tte2122_mode_modeinformation_modeinfo.jpg",
     images:["/images/sport wear/5/tte2122_mode_modeinformation_modeinfo_1.jpg",
         "/images/sport wear/5/tte2122_mode_modeinformation_modeinfo_2.jpg",
