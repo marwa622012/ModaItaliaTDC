@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 interface MarqueeBarProps {
   items: string[];
-  loopsBeforeStop?: number; // كام دورة يعمل قبل ما يوقف - افتراضي 3
+  loopsBeforeStop?: number; // ÙƒØ§Ù… Ø¯ÙˆØ±Ø© ÙŠØ¹Ù…Ù„ Ù‚Ø¨Ù„ Ù…Ø§ ÙŠÙˆÙ‚Ù - Ø§ÙØªØ±Ø§Ø¶ÙŠ 3
 }
 
 export default function MarqueeBar({
@@ -42,7 +42,7 @@ export default function MarqueeBar({
         }}
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => {
-          // ماترجعش تتحرك تاني لو خلصت اللفات المطلوبة أصلاً
+          // Ù…Ø§ØªØ±Ø¬Ø¹Ø´ ØªØªØ­Ø±Ùƒ ØªØ§Ù†ÙŠ Ù„Ùˆ Ø®Ù„ØµØª Ø§Ù„Ù„ÙØ§Øª Ø§Ù„Ù…Ø·Ù„ÙˆØ¨Ø© Ø£ØµÙ„Ø§Ù‹
           if (loopCount.current < loopsBeforeStop) setIsPaused(false);
         }}
       >
@@ -51,8 +51,8 @@ export default function MarqueeBar({
             <span className="whitespace-nowrap px-5 font-serif text-2xl text-brand-black transition-colors hover:text-brand-orange md:text-[34px]">
               {item}
             </span>
-            <span className="text-sm text-brand-orange" aria-hidden>
-              ✦
+            <span className="text-sm text-brand-orange-dark" aria-hidden>
+              âœ¦
             </span>
           </span>
         ))}

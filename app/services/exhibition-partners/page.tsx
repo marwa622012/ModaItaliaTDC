@@ -123,7 +123,7 @@ export default function ExhibitionPartners() {
           {/* Hero */}
           <FadeIn>
             <div className="mb-4 text-center">
-              <p className="mb-3 text-xs font-medium tracking-[0.15em] text-brand-orange">
+              <p className="mb-3 text-xs font-medium tracking-[0.15em] text-brand-orange-dark">
                 SERVICES
               </p>
               <h1 className="font-serif text-3xl font-semibold text-brand-black md:text-4xl">
@@ -174,7 +174,7 @@ export default function ExhibitionPartners() {
                     <Check
                       size={16}
                       strokeWidth={2.5}
-                      className="mt-0.5 shrink-0 text-brand-orange"
+                      className="mt-0.5 shrink-0 text-brand-orange-dark"
                       aria-hidden="true"
                     />
                     <p className="text-sm leading-relaxed text-brand-black/75">{point}</p>

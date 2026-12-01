@@ -27,7 +27,7 @@ const fairs: Fair[] = [
     country: "Italy",
     organizer: "Intertex",
     image: "/images/trade fairs/2.webp",
-    exhibitions: ["Intertex Milano — Twice per Year", "Ready to Show — Rho Fiera Milano"],
+    exhibitions: ["Intertex Milano â€” Twice per Year", "Ready to Show â€” Rho Fiera Milano"],
   },
   {
     country: "Spain",
@@ -67,7 +67,7 @@ return (
     <section className="bg-brand-cream text-brand-black">
         <div className="max-w-content mx-auto px-4 md:px-8 py-16 md:py-20">
         <div className="mb-14 md:mb-20">
-          <p className="text-xs tracking-widest uppercase text-brand-orange font-medium mb-3">
+          <p className="text-xs tracking-widest uppercase text-brand-orange-dark font-medium mb-3">
             Global Reach
           </p>
           <h1 className="font-serif text-3xl md:text-5xl mb-3">
@@ -127,8 +127,8 @@ return (
                 </div>
 
                 <div className={isEven ? "md:order-2" : "md:order-1"}>
-                  <p className="text-xs tracking-widest uppercase text-brand-orange font-medium mb-2">
-                    {String(i + 1).padStart(2, "0")} — Market Partner
+                  <p className="text-xs tracking-widest uppercase text-brand-orange-dark font-medium mb-2">
+                    {String(i + 1).padStart(2, "0")} â€” Market Partner
                   </p>
                   <h2 className="font-serif text-3xl md:text-4xl mb-4">{item.country}</h2>
                   <p className="text-sm text-brand-black/50 mb-6">
@@ -137,7 +137,7 @@ return (
                   <ul className="space-y-2">
                     {item.exhibitions.map((ex) => (
                       <li key={ex} className="text-brand-black/70 flex items-start gap-2">
-                        <span className="text-brand-orange mt-1">•</span>
+                        <span className="text-brand-orange-dark mt-1">â€¢</span>
                         {ex}
                       </li>
                     ))}

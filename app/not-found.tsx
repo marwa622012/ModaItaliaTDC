@@ -8,7 +8,7 @@ export default function NotFound() {
       <Header />
       <main className="bg-brand-cream">
         <div className="mx-auto max-w-2xl px-6 py-24 text-center md:py-32">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-brand-orange">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-brand-orange-dark">
             404
           </p>
           <h1 className="mb-4 font-serif text-4xl font-semibold text-brand-black md:text-5xl">

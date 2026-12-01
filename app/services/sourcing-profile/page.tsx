@@ -20,9 +20,9 @@ const sourcingServices: { icon: LucideIcon; title: string; desc: string }[] = [
 ];
 
 const whyWorkWithUs = [
-  "Direct relationships with partner factories", // كان: "Direct collaboration with factories, no intermediaries" (راجعي مع العميلة)
+  "Direct relationships with partner factories", // ÙƒØ§Ù†: "Direct collaboration with factories, no intermediaries" (Ø±Ø§Ø¬Ø¹ÙŠ Ù…Ø¹ Ø§Ù„Ø¹Ù…ÙŠÙ„Ø©)
   "Fast turnaround and flexibility on small to medium productions",
-  "Competitive pricing thanks to cost-efficient Egyptian production", // كان فيها "customs advantages" (راجعي مع العميلة)
+  "Competitive pricing thanks to cost-efficient Egyptian production", // ÙƒØ§Ù† ÙÙŠÙ‡Ø§ "customs advantages" (Ø±Ø§Ø¬Ø¹ÙŠ Ù…Ø¹ Ø§Ù„Ø¹Ù…ÙŠÙ„Ø©)
   "High quality standards and custom developments",
   "Transparent communication and full production follow-up",
 ];
@@ -43,7 +43,7 @@ export default function SourcingProfile() {
           {/* Hero */}
           <FadeIn>
             <div className="mb-10 text-center">
-              <p className="mb-3 text-xs font-medium tracking-[0.15em] text-brand-orange">
+              <p className="mb-3 text-xs font-medium tracking-[0.15em] text-brand-orange-dark">
                 SERVICE
               </p>
               <h1 className="font-serif text-4xl font-semibold text-brand-black md:text-5xl">
@@ -79,7 +79,7 @@ export default function SourcingProfile() {
               {sourcingServices.map(({ icon: Icon, title, desc }, i) => (
                 <FadeIn key={title} delay={140 + i * 60}>
                   <div className="h-full rounded-xl bg-white p-5">
-                    <Icon size={20} strokeWidth={1.6} className="text-brand-orange" aria-hidden="true" />
+                    <Icon size={20} strokeWidth={1.6} className="text-brand-orange-dark" aria-hidden="true" />
                     <p className="mt-3 text-sm font-medium text-brand-black">{title}</p>
                     <p className="mt-1 text-xs text-brand-black/60">{desc}</p>
                   </div>
@@ -99,7 +99,7 @@ export default function SourcingProfile() {
               {whyWorkWithUs.map((point, i) => (
                 <FadeIn key={point} delay={220 + i * 50}>
                   <div className="flex items-start gap-3">
-                    <Check size={16} strokeWidth={2.5} className="mt-0.5 shrink-0 text-brand-orange" aria-hidden="true" />
+                    <Check size={16} strokeWidth={2.5} className="mt-0.5 shrink-0 text-brand-orange-dark" aria-hidden="true" />
                     <p className="text-sm leading-relaxed text-brand-black/75">{point}</p>
                   </div>
                 </FadeIn>

@@ -38,13 +38,13 @@ export default function CollectionsMenu() {
         className={`flex items-center gap-1 transition-colors ${
           // isSectionActive ? "border-brand-orange bg-brand-cream font-medium text-brand-black"
           // : "border-transparent text-black/70 hover:bg-brand-cream hover:text-brand-orange"
-          isSectionActive ? "text-brand-orange" : "text-brand-black hover:text-brand-orange"
+          isSectionActive ? "text-brand-orange-dark" : "text-brand-black hover:text-brand-orange"
         }`}
         aria-expanded={open}
       >
         Designs & Trends
         <span aria-hidden className={`text-xs transition-transform ${open ? "rotate-180" : ""}`}>
-          ▾
+          â–¾
         </span>
       </button>
 

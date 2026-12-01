@@ -27,7 +27,7 @@ export default function CategoryCatalogGrid({
   return (
     <section className="max-w-content mx-auto px-4 py-16 md:px-8 md:py-0">
       <div className="mb-8">
-        <p className="text-xs font-semibold uppercase tracking-wide text-brand-orange">
+        <p className="text-xs font-semibold uppercase tracking-wide text-brand-orange-dark">
           {season}
         </p>
 

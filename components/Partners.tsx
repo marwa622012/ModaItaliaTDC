@@ -36,7 +36,7 @@ const partners = [
     logo: "/images/partners/1.avif",
 },
 ];
-/** ====== لحد هنا ====== */
+/** ====== Ù„Ø­Ø¯ Ù‡Ù†Ø§ ====== */
 
 export default function PartnersMenu() {
   const [open, setOpen] = useState(false);
@@ -61,13 +61,13 @@ export default function PartnersMenu() {
 
   return (
     <div ref={wrapperRef} className="relative">
-      {/* زر Partners في الـ navbar - بنفس ستايل باقي اللينكات */}
+      {/* Ø²Ø± Partners ÙÙŠ Ø§Ù„Ù€ navbar - Ø¨Ù†ÙØ³ Ø³ØªØ§ÙŠÙ„ Ø¨Ø§Ù‚ÙŠ Ø§Ù„Ù„ÙŠÙ†ÙƒØ§Øª */}
       <button
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-haspopup="true"
         className={`group flex items-center gap-1 text-sm font-medium transition-colors ${
-          open ? "text-brand-orange" : "text-brand-black hover:text-brand-orange"
+          open ? "text-brand-orange-dark" : "text-brand-black hover:text-brand-orange"
         }`}
       >
         Partners
@@ -77,11 +77,11 @@ export default function PartnersMenu() {
             open ? "rotate-180" : ""
           }`}
         >
-          ▾
+          â–¾
         </span>
       </button>
 
-      {/* اللوحة المنسدلة */}
+      {/* Ø§Ù„Ù„ÙˆØ­Ø© Ø§Ù„Ù…Ù†Ø³Ø¯Ù„Ø© */}
       <div
         className={`absolute left-1/2 top-full z-50 w-[min(90vw,720px)] -translate-x-1/2 pt-4 transition-all duration-300 ${
           open
@@ -90,7 +90,7 @@ export default function PartnersMenu() {
         }`}
       >
         <div className="relative overflow-hidden rounded-2xl border border-black/5 bg-white shadow-[0_24px_60px_-15px_rgba(17,17,17,0.35)]">
-          {/* شريط علوي بلون البراند */}
+          {/* Ø´Ø±ÙŠØ· Ø¹Ù„ÙˆÙŠ Ø¨Ù„ÙˆÙ† Ø§Ù„Ø¨Ø±Ø§Ù†Ø¯ */}
           <div className="h-[3px] w-full bg-brand-orange" />
 
           <div className="p-6">
@@ -112,7 +112,7 @@ export default function PartnersMenu() {
                 rel="noopener noreferrer"
                 className="group/card relative flex flex-col items-center gap-3 rounded-xl border border-black/5 bg-[#FAF9F7] p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:border-brand-orange/30 hover:bg-white hover:shadow-[0_12px_30px_-10px_rgba(230,83,31,0.35)]"
                 >
-                  {/* شكل "بطاقة قماش" - سن الخياطة في الزاوية */}
+                  {/* Ø´ÙƒÙ„ "Ø¨Ø·Ø§Ù‚Ø© Ù‚Ù…Ø§Ø´" - Ø³Ù† Ø§Ù„Ø®ÙŠØ§Ø·Ø© ÙÙŠ Ø§Ù„Ø²Ø§ÙˆÙŠØ© */}
                 <span className="pointer-events-none absolute right-2.5 top-2.5 h-2.5 w-2.5 rounded-full border border-dashed border-brand-orange/40 transition-colors group-hover/card:border-brand-orange" />
 
                 <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-black/5 bg-white">
@@ -134,7 +134,7 @@ export default function PartnersMenu() {
                     </p>
                 </div>
 
-                <span className="mt-1 flex items-center gap-1 text-[11px] font-semibold text-brand-orange opacity-0 transition-opacity duration-300 group-hover/card:opacity-100">
+                <span className="mt-1 flex items-center gap-1 text-[11px] font-semibold text-brand-orange-dark opacity-0 transition-opacity duration-300 group-hover/card:opacity-100">
                     Visit site
                     <svg
                     className="h-3 w-3"

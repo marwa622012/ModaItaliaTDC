@@ -33,7 +33,7 @@ export default function CollectionsBrowser() {
 
   return (
     <main className="max-w-content mx-auto px-4 py-12 md:px-8 md:py-16">
-      <p className="mb-8 text-xs font-semibold uppercase tracking-wide text-brand-orange md:mb-10">
+      <p className="mb-8 text-xs font-semibold uppercase tracking-wide text-brand-orange-dark md:mb-10">
         Browse all collections
       </p>
 
@@ -59,7 +59,7 @@ export default function CollectionsBrowser() {
                 </p>
                 <p
                   className={`mt-1 text-xs transition-colors duration-200 ${
-                    isActive ? "text-brand-orange" : "text-brand-black/20"
+                    isActive ? "text-brand-orange-dark" : "text-brand-black/20"
                   }`}
                 >
                   {category.designCount} designs

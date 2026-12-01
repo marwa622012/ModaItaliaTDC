@@ -10,7 +10,7 @@ const config: Config = {
       colors: {
         brand: {
           orange: "#E6531F",
-          // orange :"#EF7F1B",
+          "orange-dark": "#C2410C",
           black: "#111111",
           cream: "#F6F3EE",
         },

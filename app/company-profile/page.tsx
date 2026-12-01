@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Company Profile",
   description:
-    "Moda Italia TDC — connecting fashion, design and manufacturing between Europe and Egypt since 2015.",
+    "Moda Italia TDC â€” connecting fashion, design and manufacturing between Europe and Egypt since 2015.",
     alternates: { canonical: "/company-profile" },
 };
 
@@ -156,9 +156,9 @@ const network = [
     stat: { value: "3,000", label: "visitors daily" },
   },
   {
-    country: "Poland · November",
+    country: "Poland Â· November",
     name: "Fast Textile",
-    tag: "Textiles • Accessories • Machinery",
+    tag: "Textiles â€¢ Accessories â€¢ Machinery",
     detail:
       "A dedicated B2B textile event covering fabrics, textile and garment accessories, machinery and solutions across the textile value chain.",
     advantages: [
@@ -169,9 +169,9 @@ const network = [
     stat: null,
   },
   {
-    country: "Poland · March",
+    country: "Poland Â· March",
     name: "Fast Textile Fabrics",
-    tag: "Woven • Knitted Fabrics • Yarns",
+    tag: "Woven â€¢ Knitted Fabrics â€¢ Yarns",
     detail:
       "A specialized textile sourcing event focused on woven and knitted fabrics, yarns and related textile products.",
     advantages: [
@@ -184,7 +184,7 @@ const network = [
   {
     country: "Italy",
     name: "Intertex Milano",
-    tag: "Fabrics • Yarns • Accessories • Sourcing",
+    tag: "Fabrics â€¢ Yarns â€¢ Accessories â€¢ Sourcing",
     detail:
       "An international B2B textile platform connecting manufacturers, fabric suppliers, brands, buyers, designers and sourcing professionals across apparel fabrics, knitted and woven materials, yarns, trims and accessories.",
     advantages: [
@@ -195,22 +195,22 @@ const network = [
     stat: null,
   },
   {
-    country: "Italy · Fiera Milano Rho",
+    country: "Italy Â· Fiera Milano Rho",
     name: "Ready to Show",
-    tag: "Apparel • Knitwear • Textiles • Sourcing",
+    tag: "Apparel â€¢ Knitwear â€¢ Textiles â€¢ Sourcing",
     detail:
-  "A professional contract clothing and sourcing exhibition connecting international manufacturers with Italian and European buyers, importers, private-label companies and retailers. The 2026 edition took place on September 12–14 at Fiera Milano Rho.",
+  "A professional contract clothing and sourcing exhibition connecting international manufacturers with Italian and European buyers, importers, private-label companies and retailers. The 2026 edition took place on September 12â€“14 at Fiera Milano Rho.",
     advantages: [
       "Direct access to Italian and European buyers",
       "Strong fit for garment manufacturers, knitwear producers and textile suppliers",
       "2026 edition launches a VIP European Buyers' Hosting Program",
     ],
-    stat: { value: "Sep 12–14", label: "2026 edition" },
+    stat: { value: "Sep 12â€“14", label: "2026 edition" },
   },
   {
     country: "Morocco",
     name: "Fashion Style & Tex",
-    tag: "Fashion • Textiles • Machinery",
+    tag: "Fashion â€¢ Textiles â€¢ Machinery",
     detail:
       "A major professional platform connecting textile, fashion, apparel and machinery companies with buyers, distributors and industry professionals across Morocco and the wider African and Mediterranean markets.",
     advantages: [
@@ -223,7 +223,7 @@ const network = [
   {
     country: "Spain",
     name: "Barcelona Textile Expo",
-    tag: "Fabrics • Knitwear • Home Textiles • Yarn • Accessories",
+    tag: "Fabrics â€¢ Knitwear â€¢ Home Textiles â€¢ Yarn â€¢ Accessories",
     detail:
       "A professional sourcing platform connecting textile producers with clothing, ready-to-wear and home-textile manufacturers in Spain and international markets.",
     advantages: [
@@ -231,12 +231,12 @@ const network = [
       "Strong access to the Spanish textile and apparel market",
       "4,200 professional visitors and 300+ exhibitors from 12 countries in the published fact sheet",
     ],
-    stat: { value: "4,200", label: "visitors · 300+ exhibitors" },
+    stat: { value: "4,200", label: "visitors Â· 300+ exhibitors" },
   },
   {
     country: "Algeria",
     name: "Alger Textile",
-    tag: "Fabrics • Apparel • Home Textiles • Yarn • Machinery",
+    tag: "Fabrics â€¢ Apparel â€¢ Home Textiles â€¢ Yarn â€¢ Machinery",
     detail:
       "A professional textile meeting point creating trade relationships between textile producers and clothing, ready-to-wear and home-textile manufacturers.",
     advantages: [
@@ -244,12 +244,12 @@ const network = [
       "Professional buyer environment focused on sourcing",
       "6,800 professional visitors and 100+ exhibitors in published 2025 statistics",
     ],
-    stat: { value: "6,800", label: "visitors · 100+ exhibitors" },
+    stat: { value: "6,800", label: "visitors Â· 100+ exhibitors" },
   },
   {
     country: "Syria",
     name: "Textile Expo Syria",
-    tag: "Fabrics • Home Textiles • Knitwear • Yarn • Accessories",
+    tag: "Fabrics â€¢ Home Textiles â€¢ Knitwear â€¢ Yarn â€¢ Accessories",
     detail:
       "A specialized textile platform covering woven and knitted fabrics, home textiles, yarns, accessories and textile machinery.",
     advantages: [
@@ -262,7 +262,7 @@ const network = [
   {
     country: "Saudi Arabia",
     name: "Saudi Fashion & Tex Expo",
-    tag: "Fashion • Textiles • International Market Entry",
+    tag: "Fashion â€¢ Textiles â€¢ International Market Entry",
     detail:
       "Supporting international companies interested in entering and developing business in the Saudi fashion and textile market.",
     advantages: [
@@ -319,21 +319,21 @@ export default function CompanyProfilePage() {
 
       {/* RUNNING MASTHEAD */}
       <div id="services" className="max-w-5xl mx-auto px-6 pt-10 flex items-center justify-between running">
-        <span>Company profile · Est. 2015</span>
+        <span>Company profile Â· Est. 2015</span>
         <span>Obour City, Cairo, Egypt</span>
       </div>
 
       {/* TITLE BLOCK */}
       <section className="max-w-5xl mx-auto px-6 pt-6 pb-16 rule mt-4">
         <p className="eyebrow mt-8 mb-4">
-          Fashion · Textiles · Apparel · International business development
+          Fashion Â· Textiles Â· Apparel Â· International business development
         </p>
         <h1 className="font-serif text-5xl md:text-7xl leading-[1.05] mb-8">
           Connecting fashion,
           <br />
           design &amp; manufacturing
         </h1>
-        <p className="font-serif italic text-2xl text-brand-orange mb-10">
+        <p className="font-serif italic text-2xl text-brand-orange-dark mb-10">
           Between Europe and Egypt.
         </p>
         <div className="max-w-2xl text-brand-black/70 leading-relaxed space-y-4">
@@ -380,9 +380,9 @@ export default function CompanyProfilePage() {
 
       {/* 01 OVERVIEW / POSITIONING */}
       <section className="max-w-5xl mx-auto px-6 py-16 rule grid md:grid-cols-12 gap-8 relative overflow-hidden">
-        <p className="md:col-span-2 eyebrow">01 — Positioning</p>
+        <p className="md:col-span-2 eyebrow">01 â€” Positioning</p>
         <div className="md:col-span-10">
-          <p className="font-serif italic text-xl text-brand-orange mb-6 leading-snug">
+          <p className="font-serif italic text-xl text-brand-orange-dark mb-6 leading-snug">
             From Trends to Production. From Europe to Egypt. From Ideas to
             Business Opportunities.
           </p>
@@ -417,9 +417,9 @@ export default function CompanyProfilePage() {
         </div>
       </section>
 
-      {/* 02 SERVICES — EDITORIAL INDEX */}
+      {/* 02 SERVICES â€” EDITORIAL INDEX */}
       <section className="max-w-5xl mx-auto px-6 py-16 rule grid md:grid-cols-12 gap-8">
-        <p className="md:col-span-2 eyebrow">02 — Services</p>
+        <p className="md:col-span-2 eyebrow">02 â€” Services</p>
         <div className="md:col-span-10 divide-y divide-brand-black/10">
           {services.map((service) => (
             <div key={service.title} className="py-8 flex gap-6">
@@ -441,7 +441,7 @@ export default function CompanyProfilePage() {
                     <span key={item}>
                       {item}
                       {i < service.items.length - 1 && (
-                        <span className="text-brand-orange mx-2">·</span>
+                        <span className="text-brand-orange-dark mx-2">Â·</span>
                       )}
                     </span>
                   ))}
@@ -454,7 +454,7 @@ export default function CompanyProfilePage() {
 
       {/* 03 MARKETS, CATEGORIES & INDUSTRIES */}
       <section className="max-w-5xl mx-auto px-6 py-16 rule grid md:grid-cols-12 gap-8">
-        <p className="md:col-span-2 eyebrow">03 — Markets &amp; categories</p>
+        <p className="md:col-span-2 eyebrow">03 â€” Markets &amp; categories</p>
         <div className="md:col-span-10 grid sm:grid-cols-2 gap-x-10 gap-y-12">
           {marketGroups.map((group) => (
             <div key={group.title}>
@@ -462,7 +462,7 @@ export default function CompanyProfilePage() {
               <ul className="grid grid-cols-2 gap-x-6 gap-y-2">
                 {group.items.map((item) => (
                   <li key={item} className="flex gap-2 text-sm leading-snug text-brand-black/70">
-                    <span className="text-brand-orange/50 shrink-0">—</span>
+                    <span className="text-brand-orange/50 shrink-0">â€”</span>
                     {item}
                   </li>
                 ))}
@@ -472,9 +472,9 @@ export default function CompanyProfilePage() {
         </div>
       </section>
 
-      {/* 04 NETWORK — FULL EXHIBITION DETAIL */}
+      {/* 04 NETWORK â€” FULL EXHIBITION DETAIL */}
       <section className="max-w-5xl mx-auto px-6 py-16 rule grid md:grid-cols-12 gap-8">
-        <p className="md:col-span-2 eyebrow">04 — Network</p>
+        <p className="md:col-span-2 eyebrow">04 â€” Network</p>
         <div className="md:col-span-10 divide-y divide-brand-black/10">
           {network.map((exhibition) => (
             <div
@@ -487,7 +487,7 @@ export default function CompanyProfilePage() {
                     {exhibition.name}
                     <span className="text-brand-black/40 text-sm font-sans font-normal">
                       {" "}
-                      — {exhibition.country}
+                      â€” {exhibition.country}
                     </span>
                   </h3>
                 </div>
@@ -498,7 +498,7 @@ export default function CompanyProfilePage() {
                 <ul className="text-xs text-brand-black/50 space-y-1">
                   {exhibition.advantages.map((advantage) => (
                     <li key={advantage} className="flex gap-2">
-                      <span className="text-brand-orange">—</span>
+                      <span className="text-brand-orange-dark">â€”</span>
                       {advantage}
                     </li>
                   ))}
@@ -506,7 +506,7 @@ export default function CompanyProfilePage() {
               </div>
               {exhibition.stat && (
                 <div className="sm:text-right shrink-0">
-                  <p className="font-serif text-3xl leading-none text-brand-orange">
+                  <p className="font-serif text-3xl leading-none text-brand-orange-dark">
                     {exhibition.stat.value}
                   </p>
                   <p className="text-[11px] uppercase tracking-wide text-brand-black mt-1">
@@ -519,9 +519,9 @@ export default function CompanyProfilePage() {
         </div>
       </section>
 
-      {/* 05 WHY US — DOSSIER INDEX */}
+      {/* 05 WHY US â€” DOSSIER INDEX */}
       <section className="max-w-5xl mx-auto px-6 py-16 rule grid md:grid-cols-12 gap-8">
-        <p className="md:col-span-2 eyebrow">05 — Why us</p>
+        <p className="md:col-span-2 eyebrow">05 â€” Why us</p>
         <div className="md:col-span-10">
           <p className="font-serif italic text-2xl leading-snug mb-10 max-w-2xl">
             &ldquo;We believe successful partnerships are built on trust,
@@ -558,7 +558,7 @@ export default function CompanyProfilePage() {
 
       {/* 06 CONTACT */}
       <section className="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-12 gap-8">
-        <p className="md:col-span-2 eyebrow">06 — Contact</p>
+        <p className="md:col-span-2 eyebrow">06 â€” Contact</p>
         <div className="md:col-span-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-8">
             <div>
@@ -570,11 +570,11 @@ export default function CompanyProfilePage() {
                   <a href="mailto:heba.modaitalia@yahoo.com" className="hover:text-brand-orange">
                     heba.modaitalia@yahoo.com
                   </a>
-                  {" · "}
+                  {" Â· "}
                   <a href="tel:+201286693375" className="hover:text-brand-orange">
                     +20 128 669 3375
                   </a>
-                  {" · "}Obour City, Cairo, Egypt
+                  {" Â· "}Obour City, Cairo, Egypt
                 </p>
             </div>
             <a

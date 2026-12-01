@@ -1,26 +1,26 @@
 const reasons = [
   {
-    icon: "🏛️",
+    icon: "ðŸ›ï¸",
     title: "Italian Excellence",
     description: "Authentic Italian design and quality.",
   },
   {
-    icon: "🌐",
+    icon: "ðŸŒ",
     title: "Global Network",
     description: "Trusted partners worldwide.",
   },
   {
-    icon: "💡",
+    icon: "ðŸ’¡",
     title: "Innovation",
     description: "Continuous research and trend forecasting.",
   },
   {
-    icon: "🏭",
+    icon: "ðŸ­",
     title: "Manufacturing Focus",
     description: "Solutions tailored for manufacturers.",
   },
   {
-    icon: "♻️",
+    icon: "â™»ï¸",
     title: "Sustainability",
     description: "Committed to a more sustainable future.",
   },
@@ -42,7 +42,7 @@ export default function WhyModaItalia() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-8">
           {reasons.map((r) => (
             <div key={r.title}>
-              <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-brand-orange text-lg mb-4">
+              <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-brand-orange-dark text-lg mb-4">
                 <span aria-hidden>{r.icon}</span>
               </div>
               <h3 className="font-medium text-brand-black mb-1 text-sm">

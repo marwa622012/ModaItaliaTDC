@@ -37,7 +37,7 @@ export default function CollectionsSidebar() {
 
   return (
     <>
-      {/* ===== نسخة الديسكتوب - ثابتة دايمًا، مفيهاش زرار قفل ===== */}
+      {/* ===== Ù†Ø³Ø®Ø© Ø§Ù„Ø¯ÙŠØ³ÙƒØªÙˆØ¨ - Ø«Ø§Ø¨ØªØ© Ø¯Ø§ÙŠÙ…Ù‹Ø§ØŒ Ù…ÙÙŠÙ‡Ø§Ø´ Ø²Ø±Ø§Ø± Ù‚ÙÙ„ ===== */}
       <aside className="hidden w-56 flex-shrink-0 md:block">
         <nav className="flex flex-col gap-0.5 rounded-2xl bg-[#FAF9F7] p-1.5">
           {categories.map((category) => {
@@ -55,7 +55,7 @@ export default function CollectionsSidebar() {
               >
                 <Icon
                   size={17}
-                  className={isActive ? "text-brand-orange" : ""}
+                  className={isActive ? "text-brand-orange-dark" : ""}
                 />
                 {category.name}
               </Link>
@@ -64,10 +64,10 @@ export default function CollectionsSidebar() {
         </nav>
       </aside>
 
-      {/* ===== نسخة الموبايل - قابلة للطي بزرار X ===== */}
+      {/* ===== Ù†Ø³Ø®Ø© Ø§Ù„Ù…ÙˆØ¨Ø§ÙŠÙ„ - Ù‚Ø§Ø¨Ù„Ø© Ù„Ù„Ø·ÙŠ Ø¨Ø²Ø±Ø§Ø± X ===== */}
       <div className="mb-6 md:hidden">
         {mobileExpanded ? (
-          // الحالة الموسّعة: أيقونة + اسم لكل قسم، وزرار X في الآخر يقفل
+          // Ø§Ù„Ø­Ø§Ù„Ø© Ø§Ù„Ù…ÙˆØ³Ù‘Ø¹Ø©: Ø£ÙŠÙ‚ÙˆÙ†Ø© + Ø§Ø³Ù… Ù„ÙƒÙ„ Ù‚Ø³Ù…ØŒ ÙˆØ²Ø±Ø§Ø± X ÙÙŠ Ø§Ù„Ø¢Ø®Ø± ÙŠÙ‚ÙÙ„
           <div className="flex items-center gap-1 rounded-2xl bg-[#FAF9F7] p-1.5">
             <div className="flex flex-1 gap-1 overflow-x-auto">
               {categories.map((category) => {
@@ -86,7 +86,7 @@ export default function CollectionsSidebar() {
                   >
                     <Icon
                       size={15}
-                      className={isActive ? "text-brand-orange" : ""}
+                      className={isActive ? "text-brand-orange-dark" : ""}
                     />
                     {category.name}
                   </Link>
@@ -95,14 +95,14 @@ export default function CollectionsSidebar() {
             </div>
             <button
               onClick={() => setMobileExpanded(false)}
-              aria-label="اقفال الأسماء - عرض الأيقونات بس"
+              aria-label="Ø§Ù‚ÙØ§Ù„ Ø§Ù„Ø£Ø³Ù…Ø§Ø¡ - Ø¹Ø±Ø¶ Ø§Ù„Ø£ÙŠÙ‚ÙˆÙ†Ø§Øª Ø¨Ø³"
               className="flex-shrink-0 rounded-lg p-2 text-black/40 hover:text-brand-black"
             >
               <X size={16} />
             </button>
           </div>
         ) : (
-          // الحالة المقفولة: أيقونات بس، وزرار Menu في الآخر يفتح تاني
+          // Ø§Ù„Ø­Ø§Ù„Ø© Ø§Ù„Ù…Ù‚ÙÙˆÙ„Ø©: Ø£ÙŠÙ‚ÙˆÙ†Ø§Øª Ø¨Ø³ØŒ ÙˆØ²Ø±Ø§Ø± Menu ÙÙŠ Ø§Ù„Ø¢Ø®Ø± ÙŠÙØªØ­ ØªØ§Ù†ÙŠ
           <div className="flex items-center gap-1 rounded-2xl bg-[#FAF9F7] p-1.5">
             <div className="flex flex-1 gap-1 overflow-x-auto">
               {categories.map((category) => {
@@ -122,7 +122,7 @@ export default function CollectionsSidebar() {
                   >
                     <Icon
                       size={16}
-                      className={isActive ? "text-brand-orange" : ""}
+                      className={isActive ? "text-brand-orange-dark" : ""}
                     />
                   </Link>
                 );
@@ -130,7 +130,7 @@ export default function CollectionsSidebar() {
             </div>
             <button
               onClick={() => setMobileExpanded(true)}
-              aria-label="عرض الأسماء تاني"
+              aria-label="Ø¹Ø±Ø¶ Ø§Ù„Ø£Ø³Ù…Ø§Ø¡ ØªØ§Ù†ÙŠ"
               className="flex-shrink-0 rounded-lg p-2 text-black/40 hover:text-brand-black"
             >
               <Menu size={16} />

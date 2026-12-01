@@ -59,7 +59,7 @@ export default function OurServices() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-8">
           {services.map(({ icon: Icon, href, title, description }) => (
             <div key={title} className="flex flex-col">
-              <div className="w-12 h-12 rounded-full border border-brand-orange/30 flex items-center justify-center text-brand-orange mb-4">
+              <div className="w-12 h-12 rounded-full border border-brand-orange/30 flex items-center justify-center text-brand-orange-dark mb-4">
                 <Icon size={20} strokeWidth={1.5} aria-hidden="true" />
               </div>
               <h3 className="font-medium text-brand-black mb-2">

@@ -19,14 +19,14 @@ const fairs = [
     slug: "poland",
     organizer: "PTAK" as Organizer,
     image: "/images/trade fairs/gallery-1.jpg",
-    exhibitions: ["Trends Expo — August Edition", "Fast Textile — November Edition", "Fast Textile — March Edition"],
+    exhibitions: ["Trends Expo â€” August Edition", "Fast Textile â€” November Edition", "Fast Textile â€” March Edition"],
   },
   {
     country: "Italy",
     slug: "italy",
     organizer: "Intertex" as Organizer,
     image: "/images/italy trade fair/71959217-7f28-4fa0-aa88-87357a61016a.jfif",
-    exhibitions: ["Intertex Milano — Twice per Year", "Ready to Show — Rho Fiera Milano"],
+    exhibitions: ["Intertex Milano â€” Twice per Year", "Ready to Show â€” Rho Fiera Milano"],
   },
   {
     country: "Spain",
@@ -40,28 +40,28 @@ const fairs = [
     slug: "algeria",
     organizer: "Meridian" as Organizer,
     image: "/images/trade fairs/safex-1.jpg",
-    exhibitions: ["Alger Textile — International Textile Exhibition"],
+    exhibitions: ["Alger Textile â€” International Textile Exhibition"],
   },
   {
     country: "Saudi Arabia",
     slug: "saudi-arabia",
     organizer: "Pyramids" as Organizer,
     image: "/images/trade fairs/43fa2e3a-42ca-480a-bf91-6d674bedcac9-logo_saudifashiontexjpg.jpg",
-    exhibitions: ["Saudi Fashion & Tex Expo — Fashion, Textiles, Machinery"],
+    exhibitions: ["Saudi Fashion & Tex Expo â€” Fashion, Textiles, Machinery"],
   },
   {
     country: "Morocco",
     slug: "morocco",
     organizer: "Pyramids" as Organizer,
     image: "/images/trade fairs/3cc539b9-ef27-4513-be68-08064655495c.jpg",
-    exhibitions: ["Morocco Fashion Style & Tex — International Fashion & Textile Exhibition"],
+    exhibitions: ["Morocco Fashion Style & Tex â€” International Fashion & Textile Exhibition"],
   },
   {
     country: "Syria",
     slug: "syria",
     organizer: "Meridian" as Organizer,
     image: "/images/syria/2-2.jpg",
-    exhibitions: ["Textile Expo Syria — International Textile Exhibition"],
+    exhibitions: ["Textile Expo Syria â€” International Textile Exhibition"],
   },
 ];
 
@@ -70,7 +70,7 @@ export default function TradeFairsTabs() {
   const searchParams = useSearchParams();
   const [brokenImages, setBrokenImages] = useState<Set<string>>(new Set());
 
-  // الدولة النشطة تيجي من الرابط (?country=poland)، ولو القيمة مش معروفة نعرض الكل
+  // Ø§Ù„Ø¯ÙˆÙ„Ø© Ø§Ù„Ù†Ø´Ø·Ø© ØªÙŠØ¬ÙŠ Ù…Ù† Ø§Ù„Ø±Ø§Ø¨Ø· (?country=poland)ØŒ ÙˆÙ„Ùˆ Ø§Ù„Ù‚ÙŠÙ…Ø© Ù…Ø´ Ù…Ø¹Ø±ÙˆÙØ© Ù†Ø¹Ø±Ø¶ Ø§Ù„ÙƒÙ„
   const param = searchParams.get("country");
   const activeCountry = fairs.some((f) => f.slug === param) ? (param as string) : "all";
 
@@ -87,7 +87,7 @@ export default function TradeFairsTabs() {
     <section className="bg-brand-cream text-brand-black min-h-screen">
       <div className="max-w-content mx-auto px-4 md:px-8 py-16 md:py-20">
         <div className="mb-10 md:mb-14">
-          <p className="text-xs tracking-widest uppercase text-brand-orange font-medium mb-3">
+          <p className="text-xs tracking-widest uppercase text-brand-orange-dark font-medium mb-3">
             Global Reach
           </p>
           <h1 className="font-serif text-3xl md:text-5xl mb-3">
@@ -169,7 +169,7 @@ export default function TradeFairsTabs() {
 
                 <ul className="text-sm text-brand-black/60 space-y-1">
                   {item.exhibitions.map((ex) => (
-                    <li key={ex}>• {ex}</li>
+                    <li key={ex}>â€¢ {ex}</li>
                   ))}
                 </ul>
               </div>

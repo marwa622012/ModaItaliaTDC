@@ -50,12 +50,12 @@ export default function ContactContent() {
               Message sent.
             </p>
             <p className="mt-2 text-sm text-black/60">
-              Thanks for reaching out — someone from our team will reply to you
+              Thanks for reaching out â€” someone from our team will reply to you
               shortly.
             </p>
             <button
               onClick={() => setStatus("idle")}
-              className="mt-6 text-sm font-semibold text-brand-orange hover:underline"
+              className="mt-6 text-sm font-semibold text-brand-orange-dark hover:underline"
             >
               Send another message
             </button>
@@ -128,7 +128,7 @@ export default function ContactContent() {
             </Field>
             <p className="text-xs text-black/50">
                     By sending this message you agree to our{" "}
-                    <Link href="/privacy" className="text-brand-orange hover:underline">
+                    <Link href="/privacy" className="text-brand-orange-dark hover:underline">
                       Privacy Policy
                     </Link>
                     .

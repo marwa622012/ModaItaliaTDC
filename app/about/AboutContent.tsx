@@ -52,13 +52,13 @@ export default function AboutContent() {
     >
       {/* Header */}
       <div className="border-b border-black/5 px-8 py-7">
-        <p className="text-xs font-semibold uppercase tracking-wide text-brand-orange">
+        <p className="text-xs font-semibold uppercase tracking-wide text-brand-orange-dark">
           About us
         </p>
         <h1 className="mt-2 font-serif text-2xl font-semibold leading-snug text-brand-black md:text-3xl">
           Your strategic partner in textiles & fashion
         </h1>
-        <p className="mt-2 text-xs text-black/40">Founded 2015 · Based in Egypt</p>
+        <p className="mt-2 text-xs text-black/40">Founded 2015 Â· Based in Egypt</p>
       </div>
 
       {/* Intro */}
@@ -107,12 +107,12 @@ export default function AboutContent() {
         <div className="flex flex-col gap-3">
           {whyChooseUs.map((item) => (
             <div key={item.number} className="flex gap-3">
-              <span className="flex-shrink-0 font-serif text-sm text-brand-orange">
+              <span className="flex-shrink-0 font-serif text-sm text-brand-orange-dark">
                 {item.number}
               </span>
               <p className="text-xs leading-relaxed text-black/70">
                 <span className="font-semibold text-brand-black">
-                  {item.title} —{" "}
+                  {item.title} â€”{" "}
                 </span>
                 {item.description}
               </p>
@@ -127,7 +127,7 @@ export default function AboutContent() {
           Let&apos;s collaborate.
         </p>
         <p className="mb-4 text-xs text-white/50">
-          Fashion brand, manufacturer, or fabric producer — we&apos;re your
+          Fashion brand, manufacturer, or fabric producer â€” we&apos;re your
           ideal partner.
         </p>
         <Link

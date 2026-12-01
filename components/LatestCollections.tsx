@@ -41,7 +41,7 @@ export default function ServicesNumberedList() {
       <div className="max-w-content mx-auto px-4 md:px-8 py-16 md:py-24">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-12 md:mb-16">
           <div>
-            <p className="text-xs tracking-widest uppercase text-brand-orange font-medium mb-3">
+            <p className="text-xs tracking-widest uppercase text-brand-orange-dark font-medium mb-3">
               What We Do
             </p>
             <h2 className="font-serif text-3xl md:text-5xl">Our Services</h2>
@@ -51,9 +51,9 @@ export default function ServicesNumberedList() {
           </div>
           <Link
             href="/services"
-            className="text-brand-orange font-medium inline-flex items-center gap-2 hover:underline shrink-0"
+            className="text-brand-orange-dark font-medium inline-flex items-center gap-2 hover:underline shrink-0"
           >
-            All services <span aria-hidden>→</span>
+            All services <span aria-hidden>â†’</span>
           </Link>
         </div>
 
@@ -81,7 +81,7 @@ export default function ServicesNumberedList() {
                 aria-hidden
                 className="hidden md:flex w-10 h-10 rounded-full border border-brand-black/15 items-center justify-center shrink-0 group-hover:border-brand-orange group-hover:bg-brand-orange group-hover:text-white transition-all"
               >
-                →
+                â†’
               </span>
             </Link>
           ))}

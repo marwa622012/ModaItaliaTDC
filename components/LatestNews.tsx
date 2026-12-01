@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { newsItems } from "@/app/news/data";
 
-// أول 3 أخبار من نفس البيانات اللي في صفحة /news
+// Ø£ÙˆÙ„ 3 Ø£Ø®Ø¨Ø§Ø± Ù…Ù† Ù†ÙØ³ Ø§Ù„Ø¨ÙŠØ§Ù†Ø§Øª Ø§Ù„Ù„ÙŠ ÙÙŠ ØµÙØ­Ø© /news
 const posts = newsItems.slice(0, 3);
 
 export default function LatestNews() {
@@ -14,9 +14,9 @@ export default function LatestNews() {
         </h2>
         <Link
           href="/news"
-          className="text-brand-orange font-medium inline-flex items-center gap-2 hover:underline whitespace-nowrap"
+          className="text-brand-orange-dark font-medium inline-flex items-center gap-2 hover:underline whitespace-nowrap"
         >
-          View all news <span aria-hidden>→</span>
+          View all news <span aria-hidden>â†’</span>
         </Link>
       </div>
 
@@ -32,7 +32,7 @@ export default function LatestNews() {
                 className="object-cover object-top"
               />
             </div>
-            <p className="text-brand-orange text-xs font-semibold tracking-wide mb-2">
+            <p className="text-brand-orange-dark text-xs font-semibold tracking-wide mb-2">
               {post.date}
             </p>
             <h3 className="font-medium text-brand-black mb-3 leading-snug">
@@ -42,7 +42,7 @@ export default function LatestNews() {
               href={`/news/${post.slug}`}
               className="text-sm font-medium text-brand-black inline-flex items-center gap-1 hover:text-brand-orange transition-colors"
             >
-              Read more <span aria-hidden>→</span>
+              Read more <span aria-hidden>â†’</span>
             </Link>
           </article>
         ))}

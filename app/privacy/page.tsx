@@ -19,7 +19,7 @@ const sections = [
       <p>
         This website is operated by Moda Italia TDC, a fashion and textile agency based in Obour
         City, Cairo, Egypt. You can reach us at{" "}
-        <a href={`mailto:${EMAIL}`} className="text-brand-orange hover:underline">
+        <a href={`mailto:${EMAIL}`} className="text-brand-orange-dark hover:underline">
           {EMAIL}
         </a>
         .
@@ -88,7 +88,7 @@ const sections = [
         Depending on where you live (for example, under the EU General Data Protection
         Regulation), you may ask us to access, correct or delete the personal data we hold about
         you. Email us at{" "}
-        <a href={`mailto:${EMAIL}`} className="text-brand-orange hover:underline">
+        <a href={`mailto:${EMAIL}`} className="text-brand-orange-dark hover:underline">
           {EMAIL}
         </a>{" "}
         and we will respond.
@@ -111,7 +111,7 @@ export default function PrivacyPage() {
       <Header />
       <main className="bg-white">
         <div className="mx-auto max-w-2xl px-6 py-16 md:px-8">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-wide text-brand-orange">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-wide text-brand-orange-dark">
             Legal
           </p>
           <h1 className="mb-2 font-serif text-4xl font-semibold text-brand-black">
@@ -133,7 +133,7 @@ export default function PrivacyPage() {
           </div>
 
           <p className="mt-12 text-sm text-black/50">
-            Questions? <Link href="/contact" className="text-brand-orange hover:underline">Contact us</Link>.
+            Questions? <Link href="/contact" className="text-brand-orange-dark hover:underline">Contact us</Link>.
           </p>
         </div>
       </main>
