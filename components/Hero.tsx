@@ -59,13 +59,13 @@ export default function Hero() {
         <div className="relative">
           <div className="relative w-full aspect-[4/5] sm:aspect-[16/11] rounded-sm overflow-hidden bg-black/5">
             <Image
-              src={slide.image}
-              alt={slide.alt}
-              fill
-              priority
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-top"
-            />
+                    src={slide.image}
+                    alt={slide.alt}
+                    fill
+                    priority
+                    sizes="(min-width: 1280px) 560px, (min-width: 1024px) 45vw, (min-width: 640px) 90vw, 100vw"
+                    className="object-cover object-top"
+                  />
           </div>
         </div>
       </div>
