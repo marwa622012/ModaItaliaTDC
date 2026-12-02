@@ -16,7 +16,7 @@ export default function LatestNews() {
           href="/news"
           className="text-brand-orange-dark font-medium inline-flex items-center gap-2 hover:underline whitespace-nowrap"
         >
-          View all news <span aria-hidden>â†’</span>
+          View all news <span aria-hidden></span>
         </Link>
       </div>
 
@@ -42,7 +42,7 @@ export default function LatestNews() {
               href={`/news/${post.slug}`}
               className="text-sm font-medium text-brand-black inline-flex items-center gap-1 hover:text-brand-orange transition-colors"
             >
-              Read more <span aria-hidden>â†’</span>
+              Read more <span aria-hidden></span>
             </Link>
           </article>
         ))}

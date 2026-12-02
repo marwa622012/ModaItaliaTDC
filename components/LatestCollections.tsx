@@ -53,7 +53,7 @@ export default function ServicesNumberedList() {
             href="/services"
             className="text-brand-orange-dark font-medium inline-flex items-center gap-2 hover:underline shrink-0"
           >
-            All services <span aria-hidden>â†’</span>
+            All services <span aria-hidden></span>
           </Link>
         </div>
 
@@ -81,7 +81,6 @@ export default function ServicesNumberedList() {
                 aria-hidden
                 className="hidden md:flex w-10 h-10 rounded-full border border-brand-black/15 items-center justify-center shrink-0 group-hover:border-brand-orange group-hover:bg-brand-orange group-hover:text-white transition-all"
               >
-                â†’
               </span>
             </Link>
           ))}

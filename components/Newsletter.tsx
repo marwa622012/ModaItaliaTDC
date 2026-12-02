@@ -19,7 +19,7 @@ import { Mail, MessageCircle } from "lucide-react";
 
 export default function Newsletter() {
   return (
-    <section className="bg-brand-orange text-white">
+    <section className="bg-brand-orange-dark text-white">
       <div className="max-w-content mx-auto flex flex-col items-center justify-center gap-4 px-4 py-8 text-center md:flex-row md:gap-8 md:px-8">
         <span
           aria-hidden="true"

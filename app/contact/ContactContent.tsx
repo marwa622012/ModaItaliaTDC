@@ -50,7 +50,7 @@ export default function ContactContent() {
               Message sent.
             </p>
             <p className="mt-2 text-sm text-black/60">
-              Thanks for reaching out â€” someone from our team will reply to you
+              Thanks for reaching out someone from our team will reply to you
               shortly.
             </p>
             <button

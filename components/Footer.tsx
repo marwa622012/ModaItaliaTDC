@@ -1,13 +1,16 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import { FaInstagram, FaLinkedinIn, FaFacebookF } from "react-icons/fa";
+import { Phone, Mail, MapPin } from "lucide-react";
 
-const socials = [
+const allSocials = [
   { name: "Instagram", icon: FaInstagram, href: "#" },
   { name: "LinkedIn", icon: FaLinkedinIn, href: "https://www.linkedin.com/in/heba-ahmed-811773381/" },
   { name: "Facebook", icon: FaFacebookF, href: "https://www.facebook.com/profile.php?id=61590466752033" },
 ];
+
+// الروابط الفاضية (#) مخفية لحد ما نحط رابط حقيقي
+const socials = allSocials.filter((s) => s.href !== "#");
 
 const columns = [
   {
@@ -25,7 +28,7 @@ const columns = [
       { name: "Exclusive", href: "/collections/exclusive" },
     ],
   },
-    {
+  {
     title: "Services",
     links: [
       { name: "Fashion Trend & Design Solutions", href: "/services/fashion-trend-design" },
@@ -85,9 +88,9 @@ export default function Footer() {
             alt="Moda Italia Logo"
             width={70}
             height={70}
-            className="brightness-0 invert"
+            className="mb-4 brightness-0 invert"
           />
-          <p className="text-sm text-white/60 leading-relaxed max-w-xs">
+          <p className="text-sm text-white/70 leading-relaxed max-w-xs">
             Moda Italia connects fashion designers, brands and manufacturers
             with the finest textile collections from Italy and around the
             world.
@@ -97,10 +100,12 @@ export default function Footer() {
               <a
                 key={name}
                 href={href}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label={name}
                 className="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-xs hover:bg-white hover:text-brand-black transition-colors"
               >
-                <Icon className="w-4 h-4" />
+                <Icon className="w-4 h-4" aria-hidden="true" />
               </a>
             ))}
           </div>
@@ -110,11 +115,11 @@ export default function Footer() {
           <div key={col.title}>
             <p className="font-medium mb-4">{col.title}</p>
             <ul className="space-y-2">
-                          {col.links.map((l) => (
+              {col.links.map((l) => (
                 <li key={l.name}>
                   <Link
                     href={l.href}
-                    className="text-sm text-white/60 hover:text-white transition-colors"
+                    className="text-sm text-white/70 hover:text-white transition-colors"
                   >
                     {l.name}
                   </Link>
@@ -126,18 +131,25 @@ export default function Footer() {
 
         <div>
           <p className="font-medium mb-4">Contact Us</p>
-          <ul className="space-y-3 text-sm text-white/60">
+          <ul className="space-y-3 text-sm text-white/70">
             <li className="flex items-center gap-2">
-              <span aria-hidden>📞</span> +20 128 669 3375
+              <Phone size={16} className="shrink-0" aria-hidden="true" />
+              <a href="tel:+201286693375" className="hover:text-white transition-colors">
+                +20 128 669 3375
+              </a>
             </li>
             <li className="flex items-center gap-2">
-              <span aria-hidden>✉️</span>heba.modaitalia@yahoo.com
+              <Mail size={16} className="shrink-0" aria-hidden="true" />
+              <a
+                href="mailto:heba.modaitalia@yahoo.com"
+                className="break-all hover:text-white transition-colors"
+              >
+                heba.modaitalia@yahoo.com
+              </a>
             </li>
             <li className="flex items-start gap-2">
-              <span aria-hidden>📍</span>
-              <span>
-                Obour City, Cairo
-              </span>
+              <MapPin size={16} className="mt-0.5 shrink-0" aria-hidden="true" />
+              <span>Obour City, Cairo</span>
             </li>
           </ul>
         </div>
@@ -156,13 +168,13 @@ export default function Footer() {
                 className="group w-14 h-14 rounded-full bg-white border border-white/10 flex items-center justify-center overflow-hidden shrink-0 transition-transform hover:scale-105 hover:border-brand-orange"
               >
                 <Image
-  src={p.logo}
-  alt={p.name}
-  width={p.size ?? 56}
-  height={p.size ?? 56}
-  style={{ width: p.size ?? 56, height: p.size ?? 56 }}
-  className="object-contain grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all"
-/>
+                  src={p.logo}
+                  alt={p.name}
+                  width={p.size ?? 56}
+                  height={p.size ?? 56}
+                  style={{ width: p.size ?? 56, height: p.size ?? 56 }}
+                  className="object-contain grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all"
+                />
               </a>
             ))}
           </div>
@@ -170,11 +182,13 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="max-w-content mx-auto px-4 md:px-8 py-5 text-xs text-white/40 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <p>© {new Date().getFullYear()} Moda Italia. All rights reserved.<Link href="/privacy" className="hover:text-brand-orange">Privacy Policy</Link></p>
+        <div className="max-w-content mx-auto px-4 md:px-8 py-5 text-xs text-white/70 flex flex-col sm:flex-row items-center justify-between gap-2">
+          <p>&copy; {new Date().getFullYear()} Moda Italia. All rights reserved.</p>
+          <Link href="/privacy" className="hover:text-brand-orange transition-colors">
+            Privacy Policy
+          </Link>
         </div>
       </div>
     </footer>
   );
 }
-

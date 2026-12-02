@@ -58,7 +58,7 @@ export default function AboutContent() {
         <h1 className="mt-2 font-serif text-2xl font-semibold leading-snug text-brand-black md:text-3xl">
           Your strategic partner in textiles & fashion
         </h1>
-        <p className="mt-2 text-xs text-black/40">Founded 2015 Â· Based in Egypt</p>
+        <p className="mt-2 text-xs text-black/40">Founded 2015 Based in Egypt</p>
       </div>
 
       {/* Intro */}
@@ -112,7 +112,7 @@ export default function AboutContent() {
               </span>
               <p className="text-xs leading-relaxed text-black/70">
                 <span className="font-semibold text-brand-black">
-                  {item.title} â€”{" "}
+                  {item.title}{" "}
                 </span>
                 {item.description}
               </p>
@@ -127,7 +127,7 @@ export default function AboutContent() {
           Let&apos;s collaborate.
         </p>
         <p className="mb-4 text-xs text-white/50">
-          Fashion brand, manufacturer, or fabric producer â€” we&apos;re your
+          Fashion brand, manufacturer, or fabric producer we&apos;re your
           ideal partner.
         </p>
         <Link

@@ -75,7 +75,7 @@ export default function OurServices() {
                 aria-label={`Learn more about ${title}`}
                 className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-brand-black hover:text-brand-orange transition-colors"
               >
-                Learn more <ArrowRight size={14} />
+                Learn more <ArrowRight size={14} aria-hidden="true"/>
               </Link>
             </div>
           ))}

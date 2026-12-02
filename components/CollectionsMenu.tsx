@@ -44,7 +44,7 @@ export default function CollectionsMenu() {
       >
         Designs & Trends
         <span aria-hidden className={`text-xs transition-transform ${open ? "rotate-180" : ""}`}>
-          â–¾
+        
         </span>
       </button>
 

@@ -27,10 +27,10 @@ export default function Hero() {
     <section className="bg-brand-cream">
       <div className="max-w-content mx-auto px-4 md:px-8 py-10 md:py-14 grid lg:grid-cols-2 gap-10 items-center">
         <div>
-          <p className="text-brand-orange-dark text-xs font-semibold tracking-widest uppercase mb-4">
+          <p className="text-brand-orange text-xs font-semibold tracking-widest uppercase mb-4">
             Fashion &amp; Textile Agency
           </p>
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.05] text-brand-orange-dark italic">
+          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.05] text-brand-orange italic">
             Moda Italia TDC
           </h1>
           <p className="mt-6 text-black/60 max-w-md leading-relaxed">
@@ -42,9 +42,9 @@ export default function Hero() {
           <div className="mt-9 flex flex-wrap gap-4">
             <a
               href="/collections"
-              className="inline-flex items-center gap-2 bg-brand-orange text-white font-medium px-6 py-3.5 rounded-sm hover:bg-brand-orange/90 transition-colors"
+              className="inline-flex items-center gap-2 bg-brand-orange-dark text-white font-medium px-6 py-3.5 rounded-sm hover:bg-brand-orange-dark/90 transition-colors"
             >
-              Explore Designs <span aria-hidden>â†’</span>
+              Explore Designs <span aria-hidden></span>
             </a>
             <a
               href="/assets/MODA_Italia_Brochure-1.pdf"

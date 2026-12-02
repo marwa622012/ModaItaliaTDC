@@ -57,15 +57,6 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3 md:gap-4">
-          {/* <button
-            aria-label="Search"
-            className="hidden text-[#111111] hover:text-[#E6531F] sm:block"
-          >
-            🔍
-          </button> */}
-          {/* <button className="hidden items-center gap-1 text-sm text-[#111111] md:flex">
-            🌐 EN <span aria-hidden className="text-xs">▾</span>
-          </button> */}
           <Link
             href="/contact"
             className="hidden rounded-sm bg-[#111111] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-black/80 lg:inline-block"

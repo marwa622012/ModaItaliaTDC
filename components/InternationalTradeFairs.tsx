@@ -102,9 +102,9 @@ export default function InternationalTradeFairs() {
             </h2>
             <Link
               href="/trade-fairs"
-              className="text-brand-orange-dark font-medium inline-flex items-center gap-2 hover:underline"
+              className="text-brand-orange font-medium inline-flex items-center gap-2 hover:underline"
             >
-              View all fairs <span aria-hidden>â†’</span>
+              View all fairs <span aria-hidden></span>
             </Link>
           </div>
 
@@ -114,7 +114,7 @@ export default function InternationalTradeFairs() {
             onClick={() => setIsPaused((p) => !p)}
             className="hidden sm:flex w-9 h-9 rounded-full border border-white/20 items-center justify-center hover:bg-white hover:text-brand-black transition-colors"
           >
-            {isPaused ? "â–¶" : "âšâš"}
+          
           </button>
         </div>
 
@@ -188,7 +188,9 @@ export default function InternationalTradeFairs() {
                     )}
 
                     <div className="absolute bottom-3 left-3 flex items-center gap-2">
-                      <p className="font-serif text-lg text-white">{item.country}</p>
+                      <p className="font-serif text-lg text-white">
+                        {item.country}
+                      </p>
                     </div>
                   </div>
                 </Link>
