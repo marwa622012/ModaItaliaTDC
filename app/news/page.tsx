@@ -33,12 +33,14 @@ export default function NewsPage() {
                 />
               </div>
               <h2 className="font-medium text-lg mb-2">{item.title}</h2>
+          
               <Link
-                href={`/news/${item.slug}`}
-                className="text-brand-orange-dark text-sm hover:underline"
-              >
-                Read more
-              </Link>
+                  href={`/news/${item.slug}`}
+                  className="text-brand-orange-dark text-sm hover:underline"
+                >
+                  Read more<span className="sr-only"> about {item.title}</span>{" "}
+                  <span aria-hidden="true">→</span>
+                </Link>
             </div>
           ))}
         </div>

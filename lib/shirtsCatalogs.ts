@@ -34,7 +34,6 @@ export const shirtsCatalogs: Catalog[] = [
       "/images/shirts/shirt 2/Dobby_3_2048x2048.webp",
       "/images/shirts/shirt 2/Dobby_4_2048x2048.webp",
       "/images/shirts/shirt 2/Dobby_5_2048x2048.webp",
-      "/images/shirts/shirt 2/Dobby_6_2048x2048.webp",
       "/images/shirts/shirt 2/Dobby_7_2048x2048.webp",
     ],
   },

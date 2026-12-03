@@ -71,12 +71,12 @@ export default function OurServices() {
                 {description}
               </p>
               <Link
-                href={href}
-                aria-label={`Learn more about ${title}`}
-                className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-brand-black hover:text-brand-orange transition-colors"
-              >
-                Learn more <ArrowRight size={14} sr-only/>
-              </Link>
+                  href={href}
+                  className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-brand-black hover:text-brand-orange transition-colors"
+                  >
+                      Learn more<span className="sr-only"> about {title}</span>
+                      <ArrowRight size={14} aria-hidden="true" />
+                    </Link>
             </div>
           ))}
         </div>

@@ -27,12 +27,16 @@ const fairs: Fair[] = [
     country: "Italy",
     organizer: "Intertex",
     image: "/images/trade fairs/2.webp",
-    exhibitions: ["Intertex Milano Twice per Year", "Ready to Show Rho Fiera Milano"],
+    exhibitions: [
+      "Intertex Milano Twice per Year",
+      "Ready to Show Rho Fiera Milano",
+    ],
   },
   {
     country: "Spain",
     organizer: "Meridian",
-    image: "/images/trade fairs/tekstilfuari-4-960x636-1.jpg",
+    image:
+      "/public/images/spain/WhatsApp Image 2026-08-13 at 3.29.59 PM (1).jpeg",
     exhibitions: ["Barcelona Textile Expo"],
   },
   {
@@ -59,13 +63,13 @@ const fairs: Fair[] = [
     organizer: "Pyramids",
     image: "/images/trade fairs/3cc539b9-ef27-4513-be68-08064655495c.jpg",
     exhibitions: ["Morocco Fashion Style & Tex"],
-},
+  },
 ];
 
 export default function TradeFairsGrouped() {
-return (
+  return (
     <section className="bg-brand-cream text-brand-black">
-        <div className="max-w-content mx-auto px-4 md:px-8 py-16 md:py-20">
+      <div className="max-w-content mx-auto px-4 md:px-8 py-16 md:py-20">
         <div className="mb-14 md:mb-20">
           <p className="text-xs tracking-widest uppercase text-brand-orange-dark font-medium mb-3">
             Global Reach
@@ -74,23 +78,24 @@ return (
             International Exhibition Network
           </h1>
           <p className="text-brand-black/60 max-w-xl">
-            Moda Italia collaborates with international exhibition organizers and
-            trade-event partners to help companies identify suitable markets, participate
-            in relevant exhibitions, and generate commercial opportunities.
+            Moda Italia collaborates with international exhibition organizers
+            and trade-event partners to help companies identify suitable
+            markets, participate in relevant exhibitions, and generate
+            commercial opportunities.
           </p>
         </div>
 
-    <div className="flex flex-wrap gap-x-6 gap-y-2 mb-16 pb-8 border-b border-brand-black/10">
-  {fairs.map((f) => (
-    <a
-      key={f.country}
-      href={"#" + f.country.toLowerCase().replace(/\s+/g, "-")}
-      className="text-sm text-brand-black/50 hover:text-brand-orange transition-colors"
-    >
-      {f.country}
-    </a>
-  ))}
-</div>
+        <div className="flex flex-wrap gap-x-6 gap-y-2 mb-16 pb-8 border-b border-brand-black/10">
+          {fairs.map((f) => (
+            <a
+              key={f.country}
+              href={"#" + f.country.toLowerCase().replace(/\s+/g, "-")}
+              className="text-sm text-brand-black/50 hover:text-brand-orange transition-colors"
+            >
+              {f.country}
+            </a>
+          ))}
+        </div>
 
         <div className="flex flex-col">
           {fairs.map((item, i) => {
@@ -130,13 +135,18 @@ return (
                   <p className="text-xs tracking-widest uppercase text-brand-orange-dark font-medium mb-2">
                     {String(i + 1).padStart(2, "0")} Market Partner
                   </p>
-                  <h2 className="font-serif text-3xl md:text-4xl mb-4">{item.country}</h2>
+                  <h2 className="font-serif text-3xl md:text-4xl mb-4">
+                    {item.country}
+                  </h2>
                   <p className="text-sm text-brand-black/50 mb-6">
                     In collaboration with {style.label}
                   </p>
                   <ul className="space-y-2">
                     {item.exhibitions.map((ex) => (
-                      <li key={ex} className="text-brand-black/70 flex items-start gap-2">
+                      <li
+                        key={ex}
+                        className="text-brand-black/70 flex items-start gap-2"
+                      >
                         <span className="text-brand-orange-dark mt-1"></span>
                         {ex}
                       </li>
@@ -147,7 +157,7 @@ return (
             );
           })}
         </div>
-        </div>
+      </div>
     </section>
-);
+  );
 }

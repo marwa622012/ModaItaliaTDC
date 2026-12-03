@@ -16,8 +16,9 @@ export default function LatestNews() {
           href="/news"
           className="text-brand-orange-dark font-medium inline-flex items-center gap-2 hover:underline whitespace-nowrap"
         >
-          View all news <span aria-hidden></span>
+          View all news <span className="sr-only"> <span aria-hidden>→</span></span>
         </Link>
+        
       </div>
 
       <div className="grid sm:grid-cols-3 gap-8">
